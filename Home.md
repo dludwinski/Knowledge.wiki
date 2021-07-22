@@ -6,8 +6,8 @@ Pages:
 * [[Healthcare_Authors| Healthcare Authors]]
 * [[Assorted_Knowledge |Assorted Knowledge]]
 * [[Assorted_Articles | Assorted Articles]]
-* [Data Sources][data]
-
+* [Old, self-hosted data Sources][data]
+* [[Data_Sources | Data Sources]]
 
 
 [data]: http://dludwinski.com/wiki/index.php?title=Data_Sources

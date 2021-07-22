@@ -7,7 +7,7 @@ Pages:
 * [[Assorted_Knowledge |Assorted Knowledge]]
 * [[Assorted_Articles | Assorted Articles]]
 * [Old, self-hosted data Sources][data]
-* [[Data_Sources | Data Sources]]
+* [[Data Sources | Data_Sources]]
 
 
 [data]: http://dludwinski.com/wiki/index.php?title=Data_Sources

@@ -6,8 +6,9 @@ Pages:
 * [[Healthcare_Authors| Healthcare Authors]]
 * [[Assorted_Knowledge |Assorted Knowledge]]
 * [[Assorted_Articles | Assorted Articles]]
-* [Old, self-hosted data Sources][data]
 * [[Data Sources | Data_Sources]]
 
+*[[Conferences | Conferences]]
 
-[data]: http://dludwinski.com/wiki/index.php?title=Data_Sources
+Aside from general knowledge, the idea will be to better capture things that I've [bookmarked on twitter](https://twitter.com/i/bookmarks)
+

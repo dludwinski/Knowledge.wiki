@@ -16,6 +16,13 @@ http://www.econ.upf.edu/~cnicodemo/files/AEHESG2022.pdf
 Deadline for submission is July 25, 2021
 https://euhea.eu/euhea-seminar-series-2021.html
 
+## [SEA](https://www.southerneconomic.org/conference/)
+November 20-22, 2021 | Houston, TX
+Submissions Due: May 3, 2021
+
+## Notes:
+"Is there a number of conferences a new AP should be shooting to attend/present at?" https://twitter.com/KelsiGHobbs/status/1417519057746661384
+
 
 [1]: https://docs.google.com/spreadsheets/u/1/d/1MNeXLKiwQA4MK3cZ3Hr1WWXZTReh3rKQU_yfTKnu-hg/edit?usp=sharing 
 [apam]: appam.org

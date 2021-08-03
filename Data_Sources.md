@@ -1,5 +1,6 @@
 
 # Data
+* [Opportunity Insights (Raj Chetty)](https://opportunityinsights.org/data/) "These datasets allow you to analyze social mobility and a variety of other outcomes from life expectancy to patent rates by neighborhood, college, parental income level, and racial background."
 *	[Econlit](http://cu-cel.org/licensedb/licenses/license_info.php?titlecode=EconLit)
 *	[Inter-University Consortium for Political and Social Research (ICPSR)](http://www.icpsr.umich.edu/icpsrweb/ICPSR/)
 *	[R datasets](http://stat.ethz.ch/R-manual/R-patched/library/datasets/html/00Index.html)

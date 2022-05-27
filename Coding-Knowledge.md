@@ -12,6 +12,7 @@
 * https://rladiessydney.org/courses/ryouwithme/01-basicbasics-0/
 * Coding for economist, an interactive book: https://aeturrell.github.io/coding-for-economists/intro.html
 * https://www.r4epi.com/ (says its geared towards epidemiologist, but a great reference!)
+* https://bookdown.org/ndphillips/YaRrr/
 
 https://cran.r-project.org/web/packages/data.table/vignettes/
 * https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html

@@ -113,6 +113,7 @@
 *	[FL healthcare data](http://www.floridahealthfinder.gov/Researchers/OrderData/order-data.aspx)
 *	[California Healthcare Data](https://data.chhs.ca.gov/)
 *	South [South Carolina seems to have good Medicaid Data](https://www.scdhhs.gov/resource/fee-schedules)
+* MN All Payer Claims Database https://www.health.state.mn.us/data/apcd/publicusefiles/index.html
 
 ### CMS (Center for Medicare and Medicaid Services) Data
 *	[Medicare Provider Utilization and Payment Data](https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/index.html)

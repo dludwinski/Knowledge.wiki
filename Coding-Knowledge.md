@@ -7,6 +7,7 @@
 * A bunch of different R tutorials from Data flair: https://data-flair.training/blogs/rstudio-tutorial/
 
 ## R "Books":
+* [R for data science](https://r4ds.had.co.nz/index.html)
 * [ModernDive](https://moderndive.netlify.app/1-getting-started.html)
   * Focus on introducing tidyverse / wrangling data
 * [RYouWithMe](https://rladiessydney.org/courses/ryouwithme/) Some short simple, instructions on how to get started. Definitely not comprehensive.

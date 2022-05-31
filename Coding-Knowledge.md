@@ -19,8 +19,10 @@
 * [Advanced R](https://adv-r.hadley.nz/index.html) Assumes some prior programming knowledge. Covers advanced functions, and under the hood stuff.
   * (first edition: http://adv-r.had.co.nz/Introduction.html) 
 
-https://cran.r-project.org/web/packages/data.table/vignettes/
-* https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html
+## R Other
+* https://rdrr.io/r/base/apply.html
+* https://cran.r-project.org/web/packages/data.table/vignettes/
+  * https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html
 
 ## List of specific things
 * Presentations in markdown: https://github.com/yihui/xaringan/wiki

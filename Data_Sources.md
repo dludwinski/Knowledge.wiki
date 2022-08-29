@@ -26,6 +26,10 @@
 *	 https://en.wikipedia.org/wiki/Death_Master_File)
 *	[TSA Claims Data](https://www.dhs.gov/tsa-claims-data) A list of everything lost in luggage, with airport, item, and cost categories
 *	[480,000 Rotten Tomato Critic Reviews](https://www.reddit.com/r/datasets/comments/b4yy6p/480000_rotten_tomato_critic_reviews/)
+
+* https://twitter.com/Paul__Bruno/status/1564337711246360576
+* https://docs.google.com/spreadsheets/d/1xjw5Z0LLK4Fp-vrEK523uvMnSfxtJOb_5f_vKUrZJDg/edit#gid=0
+
 ## Search tools and other lists
 *	[Kaggle](https://www.kaggle.com/datasets) is the place to do data science projects
 *	[toolbox.google.com/datasetsearch](https://toolbox.google.com/datasetsearch)

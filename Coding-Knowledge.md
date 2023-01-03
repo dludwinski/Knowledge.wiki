@@ -33,3 +33,4 @@
 
 ## Other lists of resources
 * https://ianmccarthyecon.netlify.app/resources/
+* https://medium.com/@matteo.courthoud/free-causal-inference-resources-a54f1621d455

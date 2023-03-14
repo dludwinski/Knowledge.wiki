@@ -2,10 +2,12 @@
 
 ## Courses / Lectures / Tutorials
 
-* From [Stata to R](https://stata2r.github.io/) (from [Kyle Butts](https://github.com/kylebutts), [Nick Huntington-Klein](https://github.com/NickCH-K), and [Grant McDermott](https://github.com/grantmcdermott)
-  * Grant McDermott's Lectures: [Data science for economists](https://github.com/uo-ec607/lectures)
+* [Nick Huntington-Klein's resources](https://www.nickchk.com/econometrics.html)
+  * [Introduction to R for Economists](https://www.youtube.com/playlist?list=PLcTBLulJV_AIuXCxr__V8XAzWZosMQIfW)
 * A write up of some of the basics: https://www.jcu.edu.au/__data/assets/pdf_file/0004/1188310/R-Studio-Basics.pdf
 * A bunch of different R tutorials from Data flair: https://data-flair.training/blogs/rstudio-tutorial/
+* From [Stata to R](https://stata2r.github.io/) (from [Kyle Butts](https://github.com/kylebutts), [Nick Huntington-Klein](https://github.com/NickCH-K), and [Grant McDermott](https://github.com/grantmcdermott)
+  * Grant McDermott's Lectures: [Data science for economists](https://github.com/uo-ec607/lectures)
 
 ## R "Books":
 * [R for data science](https://r4ds.had.co.nz/index.html)
